@@ -1,0 +1,28 @@
+[package]
+name = "linkxtr-qrcode"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "MIT"
+homepage = "https://linkx.tr"
+repository = "https://github.com/Linkxtr/linkxtr-qrcode"
+documentation = "https://docs.linkx.tr/rust/introduction"
+description = "A clean, modern, and full-featured QR code generator for Laravel for Rust"
+keywords = ["qrcode", "qr", "laravel", "svg", "generator"]
+categories = ["multimedia::images", "web-programming"]
+
+[features]
+default = ["laravel"]
+laravel = ["dep:laravel-rust"]
+
+[dependencies]
+base64 = "0.23"
+hex = "0.4"
+image = { version = "0.25", default-features = false, features = ["png", "webp", "jpeg", "bmp", "gif"] }
+laravel-rust = { version = "0.1", optional = true }
+percent-encoding = "2"
+qrcode = { version = "0.15", default-features = false }
+resvg = { version = "0.50", default-features = false, features = ["raster-images"] }
+serde = { version = "1", features = ["derive"] }
+sha2 = "0.11"
+thiserror = "2"
