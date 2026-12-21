@@ -1,5 +1,11 @@
 # linkxtr-qrcode
 
+[![Crates.io Version](https://img.shields.io/crates/v/linkxtr-qrcode)](https://crates.io/crates/linkxtr-qrcode)
+[![Crates.io Total Downloads](https://img.shields.io/crates/d/linkxtr-qrcode)](https://crates.io/crates/linkxtr-qrcode)
+[![docs.rs](https://docs.rs/linkxtr-qrcode/badge.svg)](https://docs.rs/linkxtr-qrcode)
+[![Crates.io License](https://img.shields.io/crates/l/linkxtr-qrcode)](LICENSE)
+[![CI](https://github.com/Linkxtr/linkxtr-qrcode/actions/workflows/ci.yml/badge.svg?branch=1.x)](https://github.com/Linkxtr/linkxtr-qrcode/actions/workflows/ci.yml)
+
 A clean, modern, pure-Rust QR code generator for **Laravel for Rust**, engineered with full feature parity to [`linkxtr/laravel-qrcode`](https://github.com/Linkxtr/laravel-qrcode).
 
 - Repository: [`https://github.com/Linkxtr/linkxtr-qrcode`](https://github.com/Linkxtr/linkxtr-qrcode)
