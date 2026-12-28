@@ -1,3 +1,4 @@
+use std::str::FromStr;
 use std::time::{SystemTime, UNIX_EPOCH};
 
 use crate::error::QrCodeError;
@@ -77,6 +78,14 @@ impl From<SystemTime> for CalendarTimestamp {
                 unix_seconds: -(e.duration().as_secs() as i64),
             },
         }
+    }
+}
+
+impl FromStr for CalendarTimestamp {
+    type Err = QrCodeError;
+
+    fn from_str(s: &str) -> Result<Self, Self::Err> {
+        Self::parse(s)
     }
 }
 
