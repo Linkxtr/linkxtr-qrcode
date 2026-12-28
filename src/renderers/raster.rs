@@ -4,7 +4,7 @@ use std::io::Cursor;
 
 use image::{DynamicImage, ImageFormat, RgbaImage};
 use resvg::tiny_skia::{Pixmap, Transform};
-use resvg::usvg::{Options, Tree};
+use resvg::usvg::{Options, Resolvers, Tree};
 
 use crate::config::QrCodeConfig;
 use crate::enums::Format;
@@ -23,7 +23,7 @@ pub fn render_raster(
     format: Format,
 ) -> Result<Vec<u8>, QrCodeError> {
     let svg = render_svg(matrix, config)?;
-    let tree = Tree::from_str(&svg, &Options::default()).map_err(|err| {
+    let tree = Tree::from_str(&svg, &Options::default(), &Resolvers::default()).map_err(|err| {
         QrCodeError::RenderFailed(format!("failed to parse generated SVG: {err}"))
     })?;
 
